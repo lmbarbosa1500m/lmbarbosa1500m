@@ -47,18 +47,23 @@ Atualmente, direciono meus estudos e projetos para análise de dados, automaçã
 
 ### 01. Automação de Processos Comerciais
 Automação demonstrativa de rotinas operacionais utilizando Python, com validação de dados, processamento de solicitações e geração de logs.
+[Automação de processos comerciais](./01-automacao-processos/) | Python, Selenium, Pandas |
 
 ### 02. Análise de Faturamento com SQL
 Consultas analíticas para acompanhamento de faturamento, indicadores comerciais e análise de unidades consumidoras.
+[Consultas SQL para faturamento](./02-sql-faturamento/) | SQL |
 
 ### 03. Validação de Dados de Geração Distribuída
 Projeto de validação cadastral e consistência de percentuais de rateio utilizando Python e Pandas.
+[Validação de beneficiárias GD](./03-validacao-geracao-distribuida/) | Python, Pandas, OpenPyXL |
 
 ### 04. Dashboard Comercial
 Estrutura de indicadores para acompanhamento de desempenho operacional e resultados comerciais com Power BI.
+[Dashboard comercial](./04-dashboard-comercial/) | Power BI |
 
 ### 05. Pipeline de Dados
 Processo ETL utilizando Python e Pandas para tratamento, transformação e análise de dados.
+[Pipeline de análise de dados](./05-pipeline-analise-dados/) | Python, Pandas |
 
 ---
 
