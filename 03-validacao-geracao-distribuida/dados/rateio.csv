@@ -1,0 +1,7 @@
+uc_geradora,uc_beneficiaria,percentual,tipo_vinculo
+200001,200101,40,Autoconsumo remoto
+200001,200102,35,Autoconsumo remoto
+200001,200103,30,Autoconsumo remoto
+200002,200201,60,Geracao compartilhada
+200002,200202,40,Geracao compartilhada
+200003,200301,,Autoconsumo remoto

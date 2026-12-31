@@ -1,0 +1,5 @@
+uc,tipo_solicitacao,email_contato
+100001,Atualizacao cadastral,cliente1@exemplo.com
+100002,Analise de cadastro,cliente2@exemplo.com
+,Atualizacao cadastral,cliente3@exemplo.com
+100004,,cliente4@exemplo.com
