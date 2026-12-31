@@ -21,25 +21,25 @@ Atualmente, direciono meus estudos e projetos para análise de dados, automaçã
 
 ## 🛠️ Tecnologias e ferramentas
 
-**Dados e programação**
-- Python
-- SQL
-- Pandas
 
-**Business Intelligence**
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="45" alt="Python"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" width="45" alt="Pandas"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="45" alt="SQL"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain.svg" width="45" alt="SQL Server"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" width="45" alt="Selenium"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="45" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" width="45" alt="GitHub"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/databricks/databricks-original.svg" width="45" alt="Databricks"/>
+</p>
+
+**Business Intelligence & Sistemas**
+
 - Power BI
-- Excel
-
-**Dados e sistemas**
+- Microsoft Excel
 - SAP CCS
 - SAP CRM
 - SAP HANA
-- Databricks
-
-**Automação**
-- Python
-- Selenium
-- RPA
 
 ---
 
